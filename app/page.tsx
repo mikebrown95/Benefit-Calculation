@@ -1,0 +1,1 @@
+export default function Home(){return (<div style={{padding:20}}><h2>Disability Calculator</h2><p>Starter app running</p></div>)}
